@@ -1,10 +1,13 @@
+use crate::polygon::Shape::Shape;
+use crate::polygon::Polygon::Polygon;
 pub mod polygon;
 
 use std::io;
 use std::io::Write;
-use crate::polygon::*;
 fn main() {
-    Polygon::new(String::from("Square"), Some(ShapeV2::SQUARE(4.0)), 16.0, 16.0);
+
+    let mut p =Polygon::new(String::from("Square"), Some(Shape::SQUARE(4.0)), 12.0, 16.0);
+    print!("{}",p.calculate_area());
 }
 
 fn input(msg: &str) -> String
